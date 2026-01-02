@@ -1,0 +1,16 @@
+{
+  "adult": false,
+  "backdrop_path": "/hpXBJxLD2SEf8l2CspmSeiHrBKX.jpg",
+  "genre_ids": [18, 27, 14],
+  "id": 1062722,
+  "original_language": "en",
+  "original_title": "Frankenstein",
+  "overview": "Dr. Victor Frankenstein, a brilliant but egotistical scientist, brings a creature to life in a monstrous experiment that ultimately leads to the undoing of both the creator and his tragic creation.",
+  "popularity": 386.6643,
+  "poster_path": "/v9NLaLBbrkDwq44qG51v8T6sPuI.jpg",
+  "release_date": "2025-10-17",
+  "title": "Frankenstein",
+  "video": false,
+  "vote_average": 7.804,
+  "vote_count": 349
+}
